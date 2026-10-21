@@ -61,3 +61,6 @@ obb/*
 *.pkg
 *.exe
 build/conda/tmp
+
+# Temporary documentation folder
+temp_docs/
